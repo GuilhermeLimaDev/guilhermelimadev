@@ -2,9 +2,11 @@
 
 **`Desenvolvedor FullStack e Cientista de Dados`**
 
-Meu nome é Guilherme Santos, tenho 18 anos e sou natural de São Paulo. Concluí o ensino médio pelo Instituto Tecnológico de Barueri (ITB), onde obtive formação técnica em Informática. Atualmente, curso Sistemas de Informação na Universidade Presbiteriana Mackenzie (UPM-FCI), com foco em desenvolvimento de software, engenharia de dados e arquitetura de sistemas.
+Sou Guilherme Santos, estudante de Sistemas de Informação na Universidade Presbiteriana Mackenzie e profissional com atuação em Engenharia de Dados, Big Data, Backend e Observabilidade.
 
-Possuo mais de dois anos de experiência profissional como Estagiário de Dados e Programação na Prefeitura de Barueri, atuando no desenvolvimento de soluções utilizando tecnologias modernas. Ao longo desse período, adquiri experiência no desenvolvimento de aplicações web com React.js no frontend, na construção de APIs REST com Spring Boot no backend, além de trabalhar com manipulação, tratamento e análise de dados no contexto de engenharia de dados, bem como integração de sistemas e automação de processos com Python.
+Trabalho com construção e otimização de pipelines de dados de alto volume, integração entre sistemas, processamento de eventos, observabilidade e desenvolvimento de serviços backend, utilizando tecnologias como Java, Spring Boot, Python, SQL, ClickHouse, Kafka, Cribl, Grafana, OpenTelemetry, Docker e AWS.
+
+Tenho interesse em arquiteturas distribuídas, processamento de dados em escala, telemetria, sistemas orientados a eventos e desenvolvimento de software de alta performance, buscando aprofundamento contínuo em Linux, redes, cloud, SRE e Engenharia de Observabilidade.
 <div align="left">
   <a href="www.linkedin.com/in/guilherme-santtoss" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="linkedin logo"  />
